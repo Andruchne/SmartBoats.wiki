@@ -26,13 +26,13 @@ The actors hold variables, which decide how fast it can move, how far and how mu
 <br>
 All actors hold the same logic for movement and decision-making. The only difference between all of them, is the rewards they get for reaching objectives.
 <br>
-### Boats
+#### Boats
 The most basic actor is the boat. Each box they collect (the yellow spots on the picture), gives them 2 Points. Pirates are able to destroy these boats, to gain a specific amount of points (regardless of how many points the boat has collected). In order to retire, they need to reach the island with the blue flag. Colliding with a Navy actor, does nothing but block each others movement.
 <br>
-### Pirates
+#### Pirates
 The pirates are able to collect both boxes, as well as destroy boats. However, boats bring more (5 Points), while boxes bring way less (0.1 Points). Colliding with a Navy, results in them being destroyed.
 <br>
-### Navy
+#### Navy
 The navy are only able to destroy pirates. Colliding with a boat, as mentioned before, only leads to them being blocked in movement, while colliding with a box does nothing. For each pirate they destory, they aquire 5 Points.
 
 ### Scenario Variants
