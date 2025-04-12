@@ -3,3 +3,13 @@
 Smart Boats is a repository created by @YvensFaos, one of the lecturers from Saxion University of Applied Sciences, which simulates actors, in this case boats and pirates, in an environment where they need to fulfill a objective. At the end of each simulation, the best of them, judging by the count of the points they gathered, gets picked, saved, duplicated, and mutated, for the next simulation run. 
 Forking this repository, I wanted to experiment with this algorithm, and analyse what results can be gathered with new additions and more objectives.
 
+### New Additions & Objectives
+Both Boats and Pirates need to retire now, in order to make the gathered points actually count. To make this happen, they need to reach a Checkpoint, which position is always known to the actor.
+A new type is also added called "Navy", and hunts pirates. Different from the others, they don't need to retire, in order to save their points.
+
+### Scenario Variants
+Variant 1 - The actors can decide for themselves, when to retire
+Variant 2 - The actors need to reach a certain threshhold, in order to be able to retire
+
+
+
