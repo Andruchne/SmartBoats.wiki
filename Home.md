@@ -35,7 +35,7 @@ The Pirates are able to collect both Boxes, as well as destroy Boats. However, B
 Navys are only able to destroy Pirates. Colliding with a Boat, as mentioned before, only leads to them being blocked in movement, while colliding with a Box does nothing. For each Pirate they destory, they aquire 5 Points. Their points are automatically saved, Checkpoints don't matter.
 
 ## Procedure
-To get the actors act properly in the first place, they are evolved over 150 simulations, inside an environment that doesn't change. This means, that only a single type of actor is evolving at a time. After all three types of actors have improved upon themselves, they get put inside the same environment again, with the exception that all three types evolve at the same time. This is also done over 150 simulations. 
+To get the actors to act properly in the first place, they are evolved over 150 simulations, inside an environment that doesn't change. This means, that only a single type of actor is evolving at a time. After all three types of actors have improved upon themselves, they get put inside the same environment again, with the exception that all three types evolve at the same time. This is also done over 150 simulations. 
 <br>
 This procedure is done for two different objective variants.
 
