@@ -8,8 +8,8 @@ Both Boats and Pirates need to retire now, in order to make the gathered points 
 A new type is also added called "Navy", and hunts pirates. Different from the others, they don't need to retire, in order to save their points.
 
 ### Scenario Variants
-Variant 1 - The actors can decide for themselves, when to retire
-Variant 2 - The actors need to reach a certain threshhold, in order to be able to retire
+#### Variant 1 - The actors can decide for themselves, when to retire
+#### Variant 2 - The actors need to reach a certain threshhold, in order to be able to retire
 
 
 
