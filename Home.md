@@ -1,6 +1,6 @@
 # Smart Boats - Evolutionary Algorithm & Objectives
 ## Description
-Smart Boats is a repository created by @YvensFaos, one of the lecturers from Saxion University of Applied Sciences, which simulates actors, in this case boats and pirates, in an environment where they need to fulfill an objective. At the end of each simulation, the best of them, judging by the count of points they gathered, gets picked, saved, duplicated, and mutated, for the next simulation run. 
+Smart Boats is a Unity project created by @YvensFaos, one of the lecturers from Saxion University of Applied Sciences, which simulates actors, in this case boats and pirates, in an environment where they need to fulfill an objective. At the end of each simulation, the best of them, judging by the count of points they gathered, gets picked, saved, duplicated, and mutated, for the next simulation run. 
 <br>
 <br>
 Forking this repository, I wanted to experiment with this algorithm, and analyse what results can be gathered with new additions and more objectives. Specifically, I wanted to find out how their performance evolves over time, what properties the agents hold as they improve, what patterns in behaviour appear for what possible reasons, as well as how their approach changes, as the objectives change slightly too.
@@ -25,12 +25,15 @@ For each variation, a total of 150 Simulations were run, to have enough data to 
 The actors hold variables, which decide how fast it can move, how far and how much it can see, how random it's movement is, as well as how much worth each recognized object in sight possesses. Every time a simulation ends, all actors get replaced with the one who did best, meaning that those values get taken over. Before it gets run again, those values are changed randomly within a small range, to bring in new variations and possibilities for improvement. This process is what is meant by "mutation", mentioned in the description prior.
 <br>
 All actors hold the same logic for movement and decision-making. The only difference between all of them, is the rewards they get for reaching objectives.
-
+<br>
 ### Boats
 The most basic actor is the boat. Each box they collect (the yellow spots on the picture), gives them 2 Points. Pirates are able to destroy these boats, to gain a specific amount of points (regardless of how many points the boat has collected). In order to retire, they need to reach the island with the blue flag. Colliding with a Navy actor, does nothing but block each others movement.
 <br>
 ### Pirates
-The pirates 
+The pirates are able to collect both boxes, as well as destroy boats. However, boats bring more (5 Points), while boxes bring way less (0.1 Points). Colliding with a Navy, results in them being destroyed.
+<br>
+### Navy
+The navy are only able to destroy pirates. Colliding with a boat, as mentioned before, only leads to them being blocked in movement, while colliding with a box does nothing. For each pirate they destory, they aquire 5 Points.
 
 ### Scenario Variants
 Variant 1 - The actors can decide for themselves, when to retire
