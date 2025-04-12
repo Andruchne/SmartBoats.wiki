@@ -14,6 +14,8 @@ A new type is also added called "Navy", which hunts pirates. Different from the 
 # About the Procedure
 ## Simulation
 Every Simulation takes thirthy seconds to finish. In it, the actors can move freely and collect points in various ways. 
+<br>
+<br>
 ![image](https://github.com/user-attachments/assets/6cc3d95b-516b-4953-82ea-3c346c65cfd1)
 
 ### Scenario Variants
