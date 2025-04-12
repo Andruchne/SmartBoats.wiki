@@ -24,7 +24,7 @@ For each variation, a total of 150 Simulations were run, to have enough data to 
 ### About the Actors & Algorithm
 The actors hold variables, which decide how fast it can move, how far and how much it can see, how random it's movement is, as well as how much worth each recognized object in sight possesses. Every time a simulation ends, all actors get replaced with the one who did best, meaning that those values get taken over. Before it gets run again, those values are changed randomly within a small range, to bring in new variations and possibilities for improvement. This process is what is meant by "mutation", mentioned in the description prior.
 <br>
-All actors hold the same logic for movement and decision-making. The only difference between all of them, is the rewards they get for reaching different objectives.
+All actors hold the same logic for movement and decision-making. The only difference between all of them, is the rewards they get for reaching objectives.
 
 ### Boats
 The most basic actor is the boat. Each box they collect (the yellow spots on the picture), gives them 2 Points. Pirates are able to destroy these boats, to gain a specific amount of points (regardless of how many points the boat has collected). In order to retire, they need to reach the island with the blue flag. Colliding with a Navy actor, does nothing but block each others movement.
