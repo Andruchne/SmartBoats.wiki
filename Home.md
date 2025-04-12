@@ -1,6 +1,6 @@
 # Smart Boats - Evolutionary Algorithm & Objectives
 ## Description
-Smart Boats is a repository created by @YvensFaos, one of the lecturers from Saxion University of Applied Sciences, which simulates actors, in this case boats and pirates, in an environment where they need to fulfill a objective. At the end of each simulation, the best of them, judging by the count of the points they gathered, gets picked, saved, duplicated, and mutated, for the next simulation run. 
+Smart Boats is a repository created by @YvensFaos, one of the lecturers from Saxion University of Applied Sciences, which simulates actors, in this case boats and pirates, in an environment where they need to fulfill an objective. At the end of each simulation, the best of them, judging by the count of the points they gathered, gets picked, saved, duplicated, and mutated, for the next simulation run. 
 <br>
 <br>
 Forking this repository, I wanted to experiment with this algorithm, and analyse what results can be gathered with new additions and more objectives. Specifically, I wanted to find out how their performance evolves over time, what properties the agents hold, as they improve, what patterns in behaviour appear for what possible reasons, as well as how their approach changes, as the objectives change slightly as well.
