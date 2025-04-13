@@ -10,6 +10,17 @@ Both Boats and Pirates need to retire now, in order to make the gathered points 
 <br>
 A new type is also added called "Navy", which hunts Pirates. Different from the others, they don't need to retire, in order to save their points.
 
+### Justification
+Though not widely spread or known, Evolutionary Algorithms can be a very handy tool, when it comes to optimizing AI, balancing and bringing variation into gameplay (Armanto et al., 2023). If applied correctly, it should be able to save time and resources, otherwise spent with testing and manual optimization. This conclusion, forms the base for my research.
+
+### Research
+To get familiar with the concept and idea of an Evolutionary Algorithm, I looked at a tutorial explaining and showing more examples of use-cases (What are Genetic Algorithms? - By argonaut). This was done, next to testing sessions with the ready-made implementation of Smart Boats. To also have a scientific source backing up this process, I've researched into Evolutionary Algorithms in games, and found the relatively recent article "Evolutionary Algorithm in Game – A Systematic Review", showing data and explaining use-cases of this type of algorithm.
+
+### References
+What are Genetic Algorithms? - https://www.youtube.com/watch?v=XP2sFzp2Rig
+<br>
+Armanto, H., Rosyid, H. A. ., Muladi, & Gunawan. (2023). Evolutionary Algorithm in Game – A Systematic Review. Kinetik: Game Technology, Information System, Computer Network, Computing, Electronics, and Control, 8(2). https://doi.org/10.22219/kinetik.v8i2.1714
+
 
 # About the Procedure
 ## Simulation
@@ -46,5 +57,13 @@ This procedure is done for two different objective variants.
 
 ### Gathering Data
 During the simulation runtime, I have manually observed their behaviour at first, taking notes and interpreting possible reasons as to why their behaviour came to be as it did. Additionally to that, I have extended the script, in order to save the stats of the best actor of the simulation run, into a file. This was done, so I would be able to derive data from it, and form a proper analysis. Using a seperate Python script, written for the specific purpose to evaluate my gathered data, I have then converted these files into excel sheets. These excel sheets were then used to create the diagrams in the following chapters.
+<br>
+Although all data available has been collected and saved, the most relevant one, and the only one's shown here, are the final points, the movement speed, as well as the sight range of the actor. This was done to not overwhelm this page with info, not used for any form of analysis. If needed, the rest of the gathered and saved data, can also be found in the repository, under "Documentation".
 
+
+## Analysis - Variant 1 Base Training
+![image](https://github.com/user-attachments/assets/adb9537b-cd48-4ec2-af6e-0a4c9129c213)
+![image](https://github.com/user-attachments/assets/26fa37eb-9fa0-4d85-ae5a-537c18b878fb)
+![image](https://github.com/user-attachments/assets/22353297-a8d7-47d2-812a-edc8a4686e97)
+### Boats
 
