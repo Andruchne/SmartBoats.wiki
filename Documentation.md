@@ -129,3 +129,18 @@ The Navy on the other hand, seemed to have their own struggles too. At times, no
 ![image](https://github.com/user-attachments/assets/fa86fdf5-d6a7-44e7-8405-f71a0772f478)
 ![image](https://github.com/user-attachments/assets/318581af-7dd0-4f93-b397-01186e930da2)
 
+# Result
+
+## Simulation
+
+### General
+Eventhough 150 simulation runs were conducted, it mostly took 75 generations for them to have some sort of sophisticated behaviour patterns, which were worth analysing. Movement speed seems to be the one value, which increasingly gets higher and higher, as there are not many downsides to it. All other values are otherwise used to form strategies and behaviours. It's also noteworthy, that agents struggle way more with getting the right values, if the environment changes with them, than otherwise. 
+
+### Scenario 1
+Adding a new requirement such as a Checkpoint, is a valid approach in order to make actors behave in a certain manner. Not just that, but it also shows that Generational Algorithms are able to adjust themselves in situations, which are slightly more complex, if implemented correctly in the existing framework. 
+
+### Scenario 2
+Looking at the outcomes, the actors are quicker when it comes to reaching a specific amount of points, compared to the first variant. If that required amount is too high though, they will simply give up, and evolve in ways however they seem fit, without caring about the Checkpoint. As the Pitty Points let them continue still, there is no real downside to it, for as long as all of them are consistently ignoring the retirement aspect.
+
+## Conclusion
+All in all, Generational Algorithms are a very handy tool, which can make balancing and finding "the right" values easier. As long as an actor has a task, has values exposed for behaviour changes, and measurable results, this algorithm can help with balancing, or even making it work in the first place. Important aspects to consider, is that an environment, which doesn't change per simulation run, is best suitable for this procedure, and that reasonable goals within a manageable timeframe should be set, in order to get the desired results. This in return, also means that one is not able to use this algorithm as effectively, if it's purpose is to improve the interactions between other actors purely, especially when the requirements get more advanced. Eventhough it is still possible, the outcome can vary a lot, both positively and negatively.
