@@ -45,6 +45,6 @@ This procedure is done for two different objective variants.
 **Variant 2** - The actors need to reach a certain threshhold, in order to be able to retire
 
 ### Gathering Data
-During the simulation runtime, I have manually observed their behaviour at first, taking notes and interpreting possible reasons as to why their behaviour came to be as it did. Additionally to that, I have extended the script, in order to save the stats of the best actor of the simulation run into a file. This was done, so I would be able to derive data from it, and form a proper analysis. Using a seperate Python script, written for the specific purpose to evaluate my gathered data, I have then converted these files into excel sheets. These excel sheets were then used to create the diagrams in the following chapters.
+During the simulation runtime, I have manually observed their behaviour at first, taking notes and interpreting possible reasons as to why their behaviour came to be as it did. Additionally to that, I have extended the script, in order to save the stats of the best actor of the simulation run, into a file. This was done, so I would be able to derive data from it, and form a proper analysis. Using a seperate Python script, written for the specific purpose to evaluate my gathered data, I have then converted these files into excel sheets. These excel sheets were then used to create the diagrams in the following chapters.
 
 
