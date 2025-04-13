@@ -76,3 +76,55 @@ The most significant thing about this actor, was their increase of speed. They g
 ![image](https://github.com/user-attachments/assets/26fa37eb-9fa0-4d85-ae5a-537c18b878fb)
 ![image](https://github.com/user-attachments/assets/22353297-a8d7-47d2-812a-edc8a4686e97)
 
+
+## Analysis - Variant 1 Combined Training
+
+### General
+At first, the Navy was dominating the pirates completely. Sometimes, all pirates were destroyed, so that none would have been left to base the next generation upon. For this reason, a safety measure was implemented, so that the last alive actor is taken as winner in that case instead.
+
+### Boats
+The Boats have evolved into something, that barely takes any risks at all. Having high speed and being greedy, mostly lead to them being killed by pirates in the beginning. At the same time, the pirates were killed off fast, so especially being nice and quite in the first few seconds, had them have a greater chance of reaching the checkpoint with some amounts of points. During this training, they minimized their line of sight greatly, to the point where they were blindly and randomly moving. Towards the end though, they did get a bit faster and were able to get more points in, as the others have cooled down a bit.
+
+### Pirates
+As mentioned before, the pirates had a very rough start. The Navy was very fast and made it look almost impossible for the pirates to move at all. Over time though, the pirates adapted, got faster and were soon able to avoid these Navys, which made them have above 0 points from that point on. Otherwise, the total amount they gathered over time, fluctuated up and down, as they consistently needed to adapt to a changing environment (as all other actors evolved as well).
+
+### Navy
+The Navy had a great start at first. Dominating the simulation, they barely changed anything about themselves. As the pirates adapted to them however, they clung onto a new strategy. Instead of adjusting their values completely, to be able to catch up to them, they turned down their speed by each new run. This turned them into stationary units, similar to mines, waiting for pirates to run into them, instead of the other way around.
+
+![image](https://github.com/user-attachments/assets/302572bb-ad0f-43cb-b43c-6687a5bb8ba2)
+![image](https://github.com/user-attachments/assets/ef6a2f7d-25ad-4217-a977-c81fb459587f)
+![image](https://github.com/user-attachments/assets/65fbdd4e-467e-40a0-988a-f828ec327fb6)
+
+## Analysis - Variant 2 Base Training
+
+### General
+The threshhold for the actors was now 10 points, meaning for both Pirates, as well as Boats. In case not a single actor reached the checkpoint in time, the one who got the most points in the end and was still alive, would get picked as the winner. This is what is referred to as "Pitty Points" from now, and was implemented, to give the actors chances to improve themselves, even if they are currently not able to reach the necessary goal. As the Navy is not affected by these changes at all, no further simulations were conducted with them for the base training.
+
+### Boats
+The Boats started off really good, but fell off, the longer the simulation went on. This was most likely due to their increase of speed, and randomness in movement. As it continued, the boats stabilized, and were able to get decent amounts of points. Still, most of the time, they were not able to retire with the required amount of points, as can be seen in the "Pitty Points Use" Diagram. This might have been the case, as competition got increasingly difficult to deal with. 10 points are a big amount for a single Boat, and having many more with a similar skillset as you, also looking for them and taking them away, probably made it even harder to reach that goal.
+
+### Pirates
+The Pirates on the other hand, had an easier time to fulfill the criteria. They started out strong, adapted fairly quick, and only had the need for Pitty Points a single time, in the first couple of runs. At times, they were struggling to keep themselves inside the area of interest, due to their increasing speed, as well as lack of random movement. This only meant more possibilities to gather enough points for others though, so it didn't trigger the safety measure because of it. Towards the end, they even got more interested in Boxes than Boats. As Boats are usually near such Boxes, it mostly brought advantages for them.
+
+![image](https://github.com/user-attachments/assets/31aa114d-5ac0-4e08-8425-d6aa248cb84d)
+![image](https://github.com/user-attachments/assets/47533194-04b3-420a-902d-093ce2132573)
+![image](https://github.com/user-attachments/assets/5d29bd03-52ab-4b05-9be5-df006a1b8e7e)
+![image](https://github.com/user-attachments/assets/e12eaf1f-e132-4387-9bb6-851859b3c196)
+
+
+## Analysis - Variant 2 Combined Training
+
+### Boats
+Looking at the points, the boats seemed to have done pretty well, as they at least were able to gather a decent amount of points, with all the other actors active as well. Considering that none of them, throughout the 150 generations, has managed to retire and save their points, it becomes abundandly clear though, that having a requirement such as a minimum amount of points, is difficult to deal with, if the environment around you changes at the same time. Still, you are able to see that it did at least try to adapt to it, increasing it's speed and decreasing it's sight range.
+
+### Pirates
+Compared to Boats and Navy, the Pirates have lost everything and didn't manage to come back in any way. The Navy made sure they had a hard time chasing the boats, which made them focus more and more on Boxes instead. As Boxes don't bring a lot of points, they were never able to reach the required amount even a single time. This in return, made them pretty consistent, in only using Pitty Points, throughout the whole simulation.
+
+### Navy
+The Navy on the other hand, seemed to have their own struggles too. At times, not a single Pirate was caught by them, even with their high speed and random movements. They did improve over time though, tuning down their pace in exchange for more accuracy, bringing them a fairly consistent amount of points, starting from the 125th simulation run. Sadly, this is the only positive outcome on the combined training.
+
+![image](https://github.com/user-attachments/assets/a089a2a6-5d50-4d36-a0c5-d08628fc97c4)
+![image](https://github.com/user-attachments/assets/9f3997b8-3b1c-41c1-ab61-93927e502c41)
+![image](https://github.com/user-attachments/assets/fa86fdf5-d6a7-44e7-8405-f71a0772f478)
+![image](https://github.com/user-attachments/assets/318581af-7dd0-4f93-b397-01186e930da2)
+
