@@ -32,7 +32,7 @@ For each variation, a total of 150 Simulations were run, to have enough data to 
 <br>
 <br>
 ## About the Actors & Algorithm
-The actors hold variables, which decide how fast it can move, how far and how much it can see, how random it's movement is, as well as how much worth each recognized object in sight possesses. Every time a simulation ends, all actors get replaced with the one who did best, meaning that those values get taken over. Before it gets run again, those values are changed randomly within a small range, to bring in new variations and possibilities for improvement. This process is what is meant by "mutation", mentioned in the description prior.
+The actors hold variables, which decide how fast it can move, how far and how much it can see, how random it's movement is, as well as how much worth each recognized object in sight possesses. Every time a simulation ends, all actors get replaced with the one who did best, meaning that those values get taken over. Before it gets run again, those values have a chance for getting changed randomly within a small range, to bring in new variations and possibilities for improvement. This process is what is meant by "mutation", mentioned in the description prior.
 <br>
 All actors hold the same logic for movement and decision-making. The only difference between all of them, is the way they interact with different things, as well as the rewards they get for reaching objectives.
 <br>
