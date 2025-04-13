@@ -62,8 +62,17 @@ Although all data available has been collected and saved, the most relevant one,
 
 
 ## Analysis - Variant 1 Base Training
+
+### Boats
+The Boats stood fairly consistent, with the amount of points they gathered over time. Throughout their training, their count mostly ranged between 5 to 8 points, which might be the result of them having to dodge a significant amount of pirates, collect boxes and also be close enough to reach the checkpoint, all in the given time frame. Of course, since the faster you are, the better and saver you are able to collect points and retire, the actors also got faster over time. Their sight seems to also have decreased throughtout the process, in order to not be stuck with gathering all surrounding boxes, and possibly ending up crashing into a pirate or not be able to reach the checkpoint in time. In the end, while observing the actors during the simulation, I noticed that all of them managed to either retire before the end, or got destroyed by pirates.
+
+### Pirates
+At first, they tried to keep a balance between retiring and continuing to find sources for points, their result ranging mostly from 5 to 10 points. Interestingly enough, their radius of sight also decreased, so that they were only able to see, what was infront of them. Their range of sight, made up for it though. Relatively fast, approximately at the 50th generation, they were able to all either retire, or get destroyed in the end. What stood out the most though, especially when looking back at the Boats, was their increase of speed. This is a trend which repeats itself for all actors most of the time, as there are way more benefits when being fast, than otherwise. They also began valueing crates more than boats at first, since boats mostly focused on getting back to their own checkpoint, and following them would lure them far away, to the complete opposite side of the area. Those who valued boats more than packages, ended up never reaching their checkpoint, rendering their increased amounts of points collected (25 or more) for naught. Over time, their movement became increasingly random too, which helped them avoid the navy. As the simulation went on, and the pirates became faster and faster, they were eventually able to focus on both boxes, as well as boats, making their gathered and saved points increase drastically, compared to any other actor. 
+
+### Navy
+The most significant thing about this actor, was their increase of speed. They got way faster than the other two actors before them, wiping out most the Pirates in seconds. When implementing this new type, my first thought was that they might stick to the Boats and capture the lured in Pirates, but instead, they opted for a complete brute force strategy. With their high speed and random movement, they scanned the whole map. Since they also didn't have to worry about reaching any Checkpoints, map boundaries also didn't matter to them, making them move even outside the area, due to their random directions and speed. Similar to the Pirates their points also increased fairly well over time. Considering that there are way more Boats than Pirates, and seeing that the Navy still holds up with the amount of points the Pirates gathered, one can conclude that most of them got captured by a single Navy unit. In the end, their efficiency with destroying all pirates, varied through each simulation. Their movement was way too random to have a set consistency in that regard.
+
 ![image](https://github.com/user-attachments/assets/adb9537b-cd48-4ec2-af6e-0a4c9129c213)
 ![image](https://github.com/user-attachments/assets/26fa37eb-9fa0-4d85-ae5a-537c18b878fb)
 ![image](https://github.com/user-attachments/assets/22353297-a8d7-47d2-812a-edc8a4686e97)
-### Boats
 
