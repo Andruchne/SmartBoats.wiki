@@ -60,8 +60,9 @@ During the simulation runtime, I have manually observed their behaviour at first
 <br>
 Although all data available has been collected and saved, the most relevant one, and the only one's shown here, are the final points, the movement speed, as well as the sight range of the actor. This was done to not overwhelm this page with info, not used for any form of analysis. If needed, the rest of the gathered and saved data, can also be found in the repository, under "Documentation".
 
+# Analysis
 
-## Analysis - Variant 1 Base Training
+## Variant 1 Base Training
 
 ### Boats
 The Boats stood fairly consistent, with the amount of points they gathered over time. Throughout their training, their count mostly ranged between 5 to 8 points, which might be the result of them having to dodge a significant amount of pirates, collect boxes and also be close enough to reach the checkpoint, all in the given time frame. Of course, since the faster you are, the better and saver you are able to collect points and retire, the actors also got faster over time. Their sight seems to also have decreased throughtout the process, in order to not be stuck with gathering all surrounding boxes, and possibly ending up crashing into a pirate or not be able to reach the checkpoint in time. In the end, while observing the actors during the simulation, I noticed that all of them managed to either retire before the end, or got destroyed by pirates.
@@ -77,7 +78,7 @@ The most significant thing about this actor, was their increase of speed. They g
 ![image](https://github.com/user-attachments/assets/22353297-a8d7-47d2-812a-edc8a4686e97)
 
 
-## Analysis - Variant 1 Combined Training
+## Variant 1 Combined Training
 
 ### General
 At first, the Navy was dominating the pirates completely. Sometimes, all pirates were destroyed, so that none would have been left to base the next generation upon. For this reason, a safety measure was implemented, so that the last alive actor is taken as winner in that case instead.
@@ -95,7 +96,7 @@ The Navy had a great start at first. Dominating the simulation, they barely chan
 ![image](https://github.com/user-attachments/assets/ef6a2f7d-25ad-4217-a977-c81fb459587f)
 ![image](https://github.com/user-attachments/assets/65fbdd4e-467e-40a0-988a-f828ec327fb6)
 
-## Analysis - Variant 2 Base Training
+## Variant 2 Base Training
 
 ### General
 The threshhold for the actors was now 10 points, meaning for both Pirates, as well as Boats. In case not a single actor reached the checkpoint in time, the one who got the most points in the end and was still alive, would get picked as the winner. This is what is referred to as "Pitty Points" from now, and was implemented, to give the actors chances to improve themselves, even if they are currently not able to reach the necessary goal. As the Navy is not affected by these changes at all, no further simulations were conducted with them for the base training.
@@ -112,7 +113,7 @@ The Pirates on the other hand, had an easier time to fulfill the criteria. They 
 ![image](https://github.com/user-attachments/assets/e12eaf1f-e132-4387-9bb6-851859b3c196)
 
 
-## Analysis - Variant 2 Combined Training
+## Variant 2 Combined Training
 
 ### Boats
 Looking at the points, the boats seemed to have done pretty well, as they at least were able to gather a decent amount of points, with all the other actors active as well. Considering that none of them, throughout the 150 generations, has managed to retire and save their points, it becomes abundandly clear though, that having a requirement such as a minimum amount of points, is difficult to deal with, if the environment around you changes at the same time. Still, you are able to see that it did at least try to adapt to it, increasing it's speed and decreasing it's sight range.
